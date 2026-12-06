@@ -1,16 +1,79 @@
-## Hi there 👋
+<!-- ENGLISH VERSION -->
 
-<!--
-**nicollasnunes04/nicollasnunes04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hello, I'm Nicollas Nunes!
 
-Here are some ideas to get you started:
+### 💻 Systems Analysis and Development Student | Aspiring Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm a student of Systems Analysis and Development (ADS), passionate about technology, programming and learning new things.
+
+I'm currently building my skills through academic studies and practical projects, one step at a time.
+
+### 🚀 What I'm currently learning
+
+- 🧠 Programming Logic and Problem Solving
+- 🌐 Web Development
+- 🐍 Python Programming
+- 💻 Software Development Fundamentals
+
+### 🛠️ Technologies & Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+### 📂 Featured Projects
+
+- 📊 [Python Estatística](https://github.com/nicollasnunes04/python_estatistica) — A project exploring Python and statistical concepts.
+
+### 🎮 Beyond Programming
+
+Technology isn't my only passion!
+
+- 🦖 Dinosaur enthusiast and Jurassic franchise fan.
+- 🎮 Minecraft player and content creator on YouTube.
+- 🎬 Interested in creativity, storytelling and digital content.
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nicollasnunes04&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nicollasnunes04&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+<!-- VERSÃO EM PORTUGUÊS -->
+
+# 🇧🇷 Sobre mim
+
+Olá! Sou Nicollas Nunes, estudante de Análise e Desenvolvimento de Sistemas e entusiasta da tecnologia.
+
+Estou construindo minha jornada na programação, desenvolvendo habilidades através dos estudos e de projetos práticos.
+
+### 📚 Atualmente estudando
+
+- 🧠 Lógica de Programação e Resolução de Problemas
+- 🌐 Desenvolvimento Web
+- 🐍 Programação em Python
+- 💻 Fundamentos do Desenvolvimento de Software
+
+### 🎯 Meus interesses
+
+- 💡 Tecnologia e desenvolvimento de software.
+- 🎮 Minecraft e criação de conteúdo para YouTube.
+- 🚀 Aprendizado contínuo e novos desafios.
+
+### 📫 Vamos nos conectar?
+
+- GitHub: [@nicollasnunes04](https://github.com/nicollasnunes04)
+- YouTube: [Mago do Black](https://www.youtube.com/@mago_doblack)
+
+---
+
+⭐ *Learning every day. Building something new. One commit at a time.*
+
+⭐ *Aprendendo todos os dias. Construindo algo novo. Um commit de cada vez.*
