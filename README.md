@@ -86,3 +86,17 @@ Estou construindo minha jornada na programação, desenvolvendo habilidades atra
 ⭐ *Learning every day. Building something new. One commit at a time.*
 
 ⭐ *Aprendendo todos os dias. Construindo algo novo. Um commit de cada vez.*
+
+
+<hr/>
+
+<h2 align="center">🦖 Welcome to my Jurassic World</h2>
+
+<p align="center">
+  <img
+    src="./assets/jurassic-banner.gif"
+    width="100%"
+    alt="Animated Jurassic World Banner"
+  />
+</p>
+git add README.md animation.py assets/
