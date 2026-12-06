@@ -10,13 +10,6 @@ I'm a student of Systems Analysis and Development (ADS), passionate about techno
 
 I'm currently building my skills through academic studies and practical projects, one step at a time.
 
-### 🚀 What I'm currently learning
-
-- 🧠 Programming Logic and Problem Solving
-- 🌐 Web Development
-- 🐍 Python Programming
-- 💻 Software Development Fundamentals
-
 ### 🛠️ Technologies & Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -54,13 +47,6 @@ Olá! Sou Nicollas Nunes, estudante de Análise e Desenvolvimento de Sistemas e 
 
 Estou construindo minha jornada na programação, desenvolvendo habilidades através dos estudos e de projetos práticos.
 
-### 📚 Atualmente estudando
-
-- 🧠 Lógica de Programação e Resolução de Problemas
-- 🌐 Desenvolvimento Web
-- 🐍 Programação em Python
-- 💻 Fundamentos do Desenvolvimento de Software
-
 ### 🎯 Meus interesses
 
 - 💡 Tecnologia e desenvolvimento de software.
@@ -71,6 +57,28 @@ Estou construindo minha jornada na programação, desenvolvendo habilidades atra
 
 - GitHub: [@nicollasnunes04](https://github.com/nicollasnunes04)
 - YouTube: [Mago do Black](https://www.youtube.com/@mago_doblack)
+
+---
+
+### 🚀 What I'm currently learning
+
+- 🧠 Programming Logic and Problem Solving
+- 🏗️ Object-Oriented Programming (OOP)
+- 📋 Software Requirements Engineering
+- 🗄️ Database Fundamentals
+- 🌐 Web Development
+- 🐍 Python Programming
+
+---
+
+### 📚 Atualmente estudando
+
+- 🧠 Lógica de Programação e Resolução de Problemas
+- 🏗️ Programação Orientada a Objetos (POO)
+- 📋 Engenharia de Requisitos de Software
+- 🗄️ Fundamentos de Banco de Dados
+- 🌐 Desenvolvimento Web
+- 🐍 Programação em Python
 
 ---
 
