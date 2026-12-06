@@ -1,3 +1,46 @@
-    <audio controls loop class="audio-player" autoplay>
-        <source src="assets/theme.mp3" type="audio/mpeg">
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Jurassic World</title>
+</head>
+
+<body>
+
+    <h1>🦖 Welcome to my Jurassic World</h1>
+
+    <button id="musicButton">▶ Ativar música</button>
+
+   <audio id="music" autoplay loop>
+    <source src="./assets/theme.mp3" type="audio/mpeg">
     </audio>
+
+    <script>
+        const music = document.getElementById("music");
+        const button = document.getElementById("musicButton");
+
+        window.addEventListener("load", async () => {
+            try {
+                await music.play();
+                button.textContent = "⏸ Pause Music";
+            } catch (error) {
+                button.textContent = "▶ Ativar música";
+                console.log("Autoplay bloqueado pelo navegador.");
+            }
+        });
+
+        button.addEventListener("click", async () => {
+            if (music.paused) {
+                await music.play();
+                button.textContent = "⏸ Pause Music";
+            } else {
+                music.pause();
+                button.textContent = "▶ Play Music";
+            }
+        });
+    </script>
+
+</body>
+</html>
